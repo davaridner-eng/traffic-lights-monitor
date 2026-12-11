@@ -1,0 +1,27 @@
+# AI model weights (excluded due to size; place weights locally in root)
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Video & media datasets / runtime outputs
+videos/
+processed/
+photos_output/
+debug_output/
+synthetic_test.mp4
+ground_truth.json
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python & IDE / test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+AGENTS.md
